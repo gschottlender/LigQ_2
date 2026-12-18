@@ -178,6 +178,10 @@ application.
 
 ## Basic workflow
 
+In both local and public deployments, **Cite LigQ2** next to **Help** opens
+the full article reference. Use **Copy citation** to copy it or **View article**
+to open the paper in a new tab.
+
 **Run a search**
 1. Open **Run Search** in the top navigation.
 2. Choose **Predicted + known ligands** or **Known ligands only**. Predicted

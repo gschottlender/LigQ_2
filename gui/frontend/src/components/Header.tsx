@@ -2,6 +2,7 @@ import { CircleQuestionMark, Moon, Search, Settings, Sun } from "lucide-react";
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { useSystemPolicy } from "../context/SystemPolicyContext";
+import { CitationButton } from "./Citation";
 
 export function Header(){
     const { isWeb } = useSystemPolicy();
@@ -38,6 +39,7 @@ export function Header(){
                 </NavLink>
             </nav>
             <div className="flex items-center gap-1 sm:gap-4">
+                <CitationButton />
                 <NavLink to="/help" className="flex items-center gap-2 cursor-pointer transition-colors duration-200 hover:text-gray-300 group">
                     <CircleQuestionMark className="w-5 h-5 text-gray-500 group-hover:text-gray-300 transition-colors duration-200 dark:text-gray-100" />
                     <p className="hidden md:block text-sm text-gray-500 font-dm-sans group-hover:text-gray-300 transition-colors duration-200 dark:text-gray-100"> Help </p>

@@ -576,6 +576,7 @@ flowchart LR
 
 | Component | API calls | Notes |
 |---|---|---|
+| `Citation.tsx` | — | Provides the header citation dialog in both modes. Keep the reference aligned with `CITATION.cff`. |
 | `VisualizeResults.tsx` | `GET /api/jobs/{id}`, `GET /api/jobs/{id}/summary`, `GET`/`DELETE /api/results` | Manages search state, polling interval, history panel, and confirmed history deletion |
 | `Sidebar.tsx` | `POST /api/jobs/search` | Submits `multipart/form-data`; reads database/representation lists from `DatabaseContext` |
 | `QueryList.tsx` | — | Receives query data from `VisualizeResults`; uses a bounded, independently scrollable table with a sticky status header |
