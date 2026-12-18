@@ -1817,9 +1817,9 @@ reproducible analysis, record:
   device;
 - operating system, CPU, GPU, RAM, and measured runtime.
 
-A stable software release identifier and formal publication citation will be
-added when they become available. Until then, cite the repository together with
-the exact Git commit used for the analysis.
+Please [cite the LigQ2 article](#citation) and report the software version or
+Git commit used for your analysis. The archived release of
+[LigQ2 v1.0.0](https://doi.org/10.5281/zenodo.21796114) is available on Zenodo.
 
 ### Publication evaluation scripts
 
@@ -1872,7 +1872,14 @@ container tags, and database versions when strict reproducibility is required.
 
 ## Citation
 
-> LigQ2 v1.0.0 — https://doi.org/10.5281/zenodo.21796114
+If you use LigQ2 in your research, please cite the following article.
+
+> Gustavo Schottlender, Marcos Costa, María de Kemmeter, Sol Varela Gamarnik,
+> L. Gabriel García, Augusto Carvalho de Abreu, Mateo Álvarez, Marcelo A. Marti,
+> and Dario Fernández Do Porto.
+> **LigQ2: a Modular Framework for Protein Sequence-Guided Ligand Prioritization and Chemical Retrieval.**
+> *Journal of Chemical Information and Modeling*. Published online December 18, 2026.
+> [https://doi.org/10.1021/acs.jcim.6c02746](https://doi.org/10.1021/acs.jcim.6c02746)
 
 ## License
 

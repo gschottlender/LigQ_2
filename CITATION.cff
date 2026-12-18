@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use LigQ2, please cite this software."
+message: "If you use LigQ2 in your research, please cite the research article below."
 title: "LigQ2"
 type: software
 
@@ -41,7 +41,7 @@ authors:
     affiliation: "Instituto de Cálculo, FCEyN-UBA-CONICET; Departamento de Química Biológica, FCEyN-UBA, e IQUIBICEN-CONICET; Instituto de Ciências Exatas e Naturais, Universidade Federal do Pará"
     email: "dariofd@gmail.com"
 
-contact-persons:
+contact:
   - family-names: "Fernández Do Porto"
     given-names: "Dario"
     email: "dariofd@gmail.com"
@@ -69,3 +69,30 @@ url: "https://ligq.infra.cluster.qb.fcen.uba.ar/"
 version: 1.0.0
 date-released: 2026-08-04
 doi: "10.5281/zenodo.21796114"
+
+preferred-citation:
+  type: article
+  title: "LigQ2: a Modular Framework for Protein Sequence-Guided Ligand Prioritization and Chemical Retrieval"
+  authors:
+    - family-names: "Schottlender"
+      given-names: "Gustavo"
+    - family-names: "Costa"
+      given-names: "Marcos"
+    - family-names: "de Kemmeter"
+      given-names: "María"
+    - family-names: "Gamarnik"
+      given-names: "Sol Varela"
+    - family-names: "García"
+      given-names: "L. Gabriel"
+    - family-names: "de Abreu"
+      given-names: "Augusto Carvalho"
+    - family-names: "Álvarez"
+      given-names: "Mateo"
+    - family-names: "Marti"
+      given-names: "Marcelo A."
+    - family-names: "Do Porto"
+      given-names: "Dario Fernández"
+  journal: "Journal of Chemical Information and Modeling"
+  year: 2026
+  month: 12
+  doi: "10.1021/acs.jcim.6c02746"

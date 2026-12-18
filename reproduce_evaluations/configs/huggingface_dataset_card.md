@@ -57,8 +57,9 @@ The historical embedding metadata does not identify a model commit; the
 published embedding array and its SHA-256 preserve the actual evaluated input.
 Underlying records remain subject to their upstream licenses and attribution
 requirements. The LigQ2 source-code license does not replace those data licenses.
-Consult the respective providers for reuse terms and cite LigQ2 and the
-underlying databases/model in derivative work.
+Consult the respective providers for reuse terms. In derivative work, please cite
+the [LigQ2 article](https://doi.org/10.1021/acs.jcim.6c02746) and the underlying
+databases and model.
 
 No manuscript documents, workstation paths, credentials or operational caches
 are included in this dataset.
